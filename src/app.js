@@ -8,6 +8,7 @@ import dashboardRoutes from './routes/dashboard.routes.js';
 import categoryRoutes from './routes/category.routes.js';
 import accountRoutes from './routes/account.routes.js';
 import transactionRoutes from './routes/transaction.routes.js';
+import ticketRoutes from './routes/ticket.routes.js';
 import dotenv from "dotenv";
 dotenv.config();
 
@@ -30,5 +31,6 @@ app.use('/api/dashboard', dashboardRoutes);
 app.use('/api/categories', categoryRoutes);
 app.use('/api/accounts', accountRoutes);
 app.use('/api/transactions', transactionRoutes);
+app.use('/api/ticket', ticketRoutes);
 
 export default app;
